@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Autumn导航资源站 - 您的一站式网站导航和资源下载平台">
+    <title>Autumn导航资源站</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+    <!-- 顶部横幅 -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo-container">
+                <img src="logo.png" alt="Autumn Logo" class="logo">
+                <span class="logo-text">Autumn导航资源站</span>
+            </div>
+            <div class="search-container">
+                <form action="https://www.bing.com/search" method="get" target="_blank" class="search-form">
+                    <input type="text" name="q" placeholder="使用Bing搜索..." class="search-input">
+                    <button type="submit" class="search-button">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主体内容 -->
+    <div class="main-container">
+        <!-- 左侧边栏 -->
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <h3 class="nav-section-title">导航</h3>
+                    <ul class="nav-list">
+                        <li class="nav-item active" data-page="navigation">
+                            <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                            </svg>
+                            <span>导航页</span>
+                        </li>
+                        <li class="nav-item" data-page="resources">
+                            <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                            <span>资源页</span>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- 右侧内容区 -->
+        <main class="content">
+            <!-- 导航页 -->
+            <section id="navigation-page" class="page active">
+                <h2 class="page-title">网站导航</h2>
+                <div class="cards-grid">
+                    <!-- MSDN 我告诉你 -->
+                    <a href="https://msdn.itellyou.cn/" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path d="M12 2v4"></path>
+                                <path d="M12 18v4"></path>
+                                <path d="M2 12h4"></path>
+                                <path d="M18 12h4"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">MSDN 我告诉你</h3>
+                        <p class="card-description">微软系统镜像下载站，提供纯净的原版系统。</p>
+                    </a>
+
+                    <!-- 英伟达驱动 -->
+                    <a href="https://www.nvidia.cn/drivers/" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+                                <path d="M6 12h2"></path>
+                                <path d="M10 12h2"></path>
+                                <path d="M14 12h2"></path>
+                                <path d="M18 12h2"></path>
+                                <path d="M7 9v6"></path>
+                                <path d="M17 9v6"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">英伟达驱动</h3>
+                        <p class="card-description">NVIDIA官方显卡驱动下载，支持GeForce系列。</p>
+                    </a>
+
+                    <!-- AMD驱动 -->
+                    <a href="https://www.amd.com/zh-cn/support.html" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+                                <path d="M6 10h4v4H6z"></path>
+                                <path d="M14 10h4v4h-4z"></path>
+                                <path d="M8 12h8"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">AMD驱动</h3>
+                        <p class="card-description">AMD官方驱动下载，支持Radeon显卡和处理器。</p>
+                    </a>
+
+                    <!-- 图吧工具箱 -->
+                    <a href="https://www.tbtool.cn/download/index.html" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">图吧工具箱</h3>
+                        <p class="card-description">硬件检测工具合集，包含CPU-Z、GPU-Z等。</p>
+                    </a>
+
+                    <!-- 游戏加加 -->
+                    <a href="https://gamepp.com/" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+                                <path d="M6 12h4"></path>
+                                <path d="M8 10v4"></path>
+                                <circle cx="17" cy="10" r="1"></circle>
+                                <circle cx="15" cy="14" r="1"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">游戏加加</h3>
+                        <p class="card-description">游戏性能监控工具，实时显示FPS和硬件状态。</p>
+                    </a>
+
+                    <!-- Watt Toolkit -->
+                    <a href="https://steampp.net/" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5"></path>
+                                <path d="M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Watt Toolkit</h3>
+                        <p class="card-description">Steam社区加速工具，解决访问问题。</p>
+                    </a>
+
+                    <!-- 功耗计算器 -->
+                    <a href="https://client.szgalaxy.com/MacFriend/PowerCalculator" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                                <path d="M9 9h6v6H9z"></path>
+                                <path d="M9 1v3"></path>
+                                <path d="M15 1v3"></path>
+                                <path d="M9 20v3"></path>
+                                <path d="M15 20v3"></path>
+                                <path d="M20 9h3"></path>
+                                <path d="M20 14h3"></path>
+                                <path d="M1 9h3"></path>
+                                <path d="M1 14h3"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">功耗计算器</h3>
+                        <p class="card-description">电脑功耗计算工具，帮助选择合适电源。</p>
+                    </a>
+
+                    <!-- 微PE -->
+                    <a href="https://www.wepe.com.cn/" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+                                <path d="M8 6h8"></path>
+                                <path d="M8 10h8"></path>
+                                <path d="M8 14h4"></path>
+                                <circle cx="12" cy="18" r="1"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">微PE</h3>
+                        <p class="card-description">纯净无广告的PE系统，装机维护必备。</p>
+                    </a>
+
+                    <!-- CPU天梯图 -->
+                    <a href="https://cpu.exprank.com/" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                                <rect x="9" y="9" width="6" height="6"></rect>
+                                <path d="M9 1v3"></path>
+                                <path d="M15 1v3"></path>
+                                <path d="M9 20v3"></path>
+                                <path d="M15 20v3"></path>
+                                <path d="M20 9h3"></path>
+                                <path d="M20 15h3"></path>
+                                <path d="M1 9h3"></path>
+                                <path d="M1 15h3"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">CPU天梯图</h3>
+                        <p class="card-description">CPU性能排名图表，快速对比处理器性能。</p>
+                    </a>
+
+                    <!-- GPU天梯图 -->
+                    <a href="https://gpu.exprank.com/" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+                                <rect x="6" y="9" width="12" height="6"></rect>
+                                <path d="M6 3v3"></path>
+                                <path d="M10 3v3"></path>
+                                <path d="M14 3v3"></path>
+                                <path d="M18 3v3"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">GPU天梯图</h3>
+                        <p class="card-description">显卡性能排名图表，快速对比显卡性能。</p>
+                    </a>
+
+                    <!-- 在线键盘测试 -->
+                    <a href="https://www.zfrontier.com/lab/keyboardTester" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                <path d="M6 8h.01"></path>
+                                <path d="M10 8h.01"></path>
+                                <path d="M14 8h.01"></path>
+                                <path d="M18 8h.01"></path>
+                                <path d="M8 12h.01"></path>
+                                <path d="M12 12h.01"></path>
+                                <path d="M16 12h.01"></path>
+                                <path d="M7 16h10"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">在线键盘测试</h3>
+                        <p class="card-description">测试键盘按键是否正常工作，检测按键响应。</p>
+                    </a>
+
+                    <!-- 在线鼠标测试 -->
+                    <a href="https://testmouse.com/zh" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="5" y="2" width="14" height="20" rx="7"></rect>
+                                <path d="M12 6v4"></path>
+                                <path d="M5 10h14"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">在线鼠标测试</h3>
+                        <p class="card-description">测试鼠标按键和滚轮功能，检测鼠标状态。</p>
+                    </a>
+
+                    <!-- 在线手柄测试 -->
+                    <a href="https://www.9slab.com/gamepad/home" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 11h4"></path>
+                                <path d="M14 11h4"></path>
+                                <path d="M8 9v4"></path>
+                                <rect x="2" y="6" width="20" height="12" rx="4"></rect>
+                                <circle cx="17" cy="10" r="1"></circle>
+                                <circle cx="17" cy="14" r="1"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">在线手柄测试</h3>
+                        <p class="card-description">测试游戏手柄按键和摇杆，检测手柄功能。</p>
+                    </a>
+
+                    <!-- 在线屏幕检测 -->
+                    <a href="https://screen.bmcx.com/#welcome" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                                <path d="M8 21h8"></path>
+                                <path d="M12 17v4"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">在线屏幕检测</h3>
+                        <p class="card-description">检测屏幕坏点和色彩表现，测试显示器质量。</p>
+                    </a>
+
+                    <!-- 在线刷新率测试 -->
+                    <a href="https://testufo.com/" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                                <path d="M8 21h8"></path>
+                                <path d="M12 17v4"></path>
+                                <path d="M6 8h4l2 4h6"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">在线刷新率测试</h3>
+                        <p class="card-description">测试显示器刷新率，检测屏幕流畅度。</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 资源页 -->
+            <section id="resources-page" class="page">
+                <h2 class="page-title">资源下载</h2>
+                <div class="download-warning">
+                    ⚠️ 仅供个人学习交流使用，请于下载后24小时内删除，商业使用请购买正版。
+                </div>
+
+                <!-- 获取提取码说明 -->
+                <div class="extract-code-guide resource-category">
+                    <div class="category-header">
+                        <svg class="category-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="16" x2="12" y2="12"></line>
+                            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                        </svg>
+                        <h3 class="category-title">🔑 获取网盘提取码（防爬虫保护）</h3>
+                        <svg class="expand-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="category-content">
+                        <div class="guide-content">
+                            <div class="guide-steps">
+                                <div class="guide-step">
+                                    <span class="step-badge">①</span>
+                                    <span class="step-text">下载迅雷浏览器</span>
+                                </div>
+                                <div class="guide-step">
+                                    <span class="step-badge">②</span>
+                                    <span class="step-text">复制口令：<span class="extract-code">¥cJCmSTbuRb¥</span></span>
+                                    <button class="copy-button" onclick="copyExtractCode()">复制</button>
+                                </div>
+                                <div class="guide-step">
+                                    <span class="step-badge">③</span>
+                                    <span class="step-text">在迅雷浏览器搜索框粘贴口令获取提取码</span>
+                                </div>
+                            </div>
+                            <div class="guide-images">
+                                <img src="js1.png" alt="示例1" class="guide-img" onclick="showImageModal('js1.png')">
+                                <img src="js2.png" alt="示例2" class="guide-img" onclick="showImageModal('js2.png')">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resource-list">
+                    <!-- 设计软件类 -->
+                    <div class="resource-category">
+                        <div class="category-header">
+                            <svg class="category-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L11 18l5-5z"></path>
+                                <path d="M2 2l7.586 7.586"></path>
+                                <circle cx="11" cy="11" r="2"></circle>
+                            </svg>
+                            <h3 class="category-title">设计软件 (Windows)</h3>
+                            <svg class="expand-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </div>
+                        <div class="category-content">
+                            <div class="category-disclaimer">
+                                <p class="category-disclaimer-text">⚠️ 本分类所有资源均来自互联网，仅用于学习交流。如有侵权，请联系我们删除。</p>
+                            </div>
+                            <a href="https://pan.xunlei.com/s/VOuSlbGRnMTCOjMDZ5qmsBpuA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">Photoshop 2026集合</h4>
+                                    <p class="resource-description">Adobe Photoshop 2026版本合集，图像处理必备工具。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlIZPjitslgI1mcn84IUJA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">Substance 3D Painter 2026</h4>
+                                    <p class="resource-description">Adobe Substance 3D Painter三维材质绘制软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 开发工具类 -->
+                    <div class="resource-category">
+                        <div class="category-header">
+                            <svg class="category-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                            <h3 class="category-title">开发工具</h3>
+                            <svg class="expand-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </div>
+                        <div class="category-content">
+                            <div class="category-disclaimer">
+                                <p class="category-disclaimer-text">⚠️ 本分类所有资源均来自互联网，仅用于学习交流。如有侵权，请联系我们删除。</p>
+                            </div>
+                            <a href="https://pan.xunlei.com/s/VOuSmAWA-YwafG4fMsvxwp90A1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">IntelliJ IDEA 2026</h4>
+                                    <p class="resource-description">JetBrains IntelliJ IDEA Java开发IDE。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSmCjqvcXI9r7FrvK-TEE4A1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">IntelliJ IDEA 2025版本集合</h4>
+                                    <p class="resource-description">IntelliJ IDEA 2025版本合集，持续更新。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlUH7fvH9s3fcVHUBsFKfA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">PyCharm 2026</h4>
+                                    <p class="resource-description">JetBrains PyCharm Python开发IDE。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlVvcGRcGQgCLUolRv1BqA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">PyCharm 2025版本集合</h4>
+                                    <p class="resource-description">PyCharm 2025版本合集，持续更新。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlBmzCd7PH-Ytm4r2a_G7A1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">WebStorm 2026</h4>
+                                    <p class="resource-description">JetBrains WebStorm前端开发IDE。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlDgUzAsN5rw8kQOUBU-aA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">WebStorm 2025版本集合</h4>
+                                    <p class="resource-description">WebStorm 2025版本合集，持续更新。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlXr9Ol1DiImoWhEmETJhA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">PhpStorm 2026</h4>
+                                    <p class="resource-description">JetBrains PhpStorm PHP开发IDE。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlZnV-0Odovfn8DakaY5SA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">PhpStorm 2025版本集合</h4>
+                                    <p class="resource-description">PhpStorm 2025版本合集，持续更新。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSmKyVHCiN-2mrsJg313z0A1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">GoLand 2026</h4>
+                                    <p class="resource-description">JetBrains GoLand Go语言开发IDE。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSm3OHMdrhprc4pBnzoDBXA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">JetBrains Rider 2026</h4>
+                                    <p class="resource-description">JetBrains Rider .NET开发IDE。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSm5sNRkl21JldrNxOT9nUA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">JetBrains Rider 2025版本集合</h4>
+                                    <p class="resource-description">Rider 2025版本合集，持续更新。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSl3O5Fxc1cDGCs3u1GQdQA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">Keil 5完整安装包</h4>
+                                    <p class="resource-description">Keil uVision5嵌入式开发工具，持续更新。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 工程软件类 -->
+                    <div class="resource-category">
+                        <div class="category-header">
+                            <svg class="category-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M2 20h20"></path>
+                                <path d="M5 20V8l7-5 7 5v12"></path>
+                                <path d="M9 20v-6h6v6"></path>
+                            </svg>
+                            <h3 class="category-title">工程软件</h3>
+                            <svg class="expand-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </div>
+                        <div class="category-content">
+                            <div class="category-disclaimer">
+                                <p class="category-disclaimer-text">⚠️ 本分类所有资源均来自互联网，仅用于学习交流。如有侵权，请联系我们删除。</p>
+                            </div>
+                            <a href="https://pan.xunlei.com/s/VOuSkuxNFxc1cDGCs3u1GKajA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">中望CAD 2026</h4>
+                                    <p class="resource-description">中望CAD 2026国产CAD软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlKUZYh5yQAoAyWjjl7j5A1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">SolidWorks 2026</h4>
+                                    <p class="resource-description">SolidWorks 2026三维CAD设计软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlPkyIekUebNfKYP3WNzOA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">Revit 2027</h4>
+                                    <p class="resource-description">Autodesk Revit 2027 BIM建筑设计软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlkr447R7j9-pbg6USJJrA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">Midas Civil 2022</h4>
+                                    <p class="resource-description">Midas Civil 2022桥梁结构分析软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlgNlJ7DuVkdUWu_aYllAA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">Multisim 14.3</h4>
+                                    <p class="resource-description">Multisim 14.3电路仿真软件（64位）。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSm02tvcXI9r7FrvK-T5rTA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">LabVIEW 2025</h4>
+                                    <p class="resource-description">LabVIEW 2025图形化编程环境。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 科研工具类 -->
+                    <div class="resource-category">
+                        <div class="category-header">
+                            <svg class="category-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 3h6v11l-3 3-3-3V3z"></path>
+                                <path d="M5 21h14"></path>
+                                <path d="M5 12h4"></path>
+                                <path d="M15 12h4"></path>
+                            </svg>
+                            <h3 class="category-title">科研工具</h3>
+                            <svg class="expand-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </div>
+                        <div class="category-content">
+                            <div class="category-disclaimer">
+                                <p class="category-disclaimer-text">⚠️ 本分类所有资源均来自互联网，仅用于学习交流。如有侵权，请联系我们删除。</p>
+                            </div>
+                            <a href="https://pan.xunlei.com/s/VOuSlvO7IekUebNfKYP3WhilA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">MATLAB R2025b</h4>
+                                    <p class="resource-description">MATLAB R2025b数学计算软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlwlwkeSl1ClG4M3Gs0-vA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">MATLAB R2025a</h4>
+                                    <p class="resource-description">MATLAB R2025a数学计算软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSloXCJ7DuVkdUWu_aYr4tA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">Mathematica 14.0</h4>
+                                    <p class="resource-description">Mathematica 14.0科学计算软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlrcjOl1DiImoWhEmEgCdA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">Maple 2026</h4>
+                                    <p class="resource-description">Maple 2026数学计算软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlpuPNh4ipyVoev9lh2CuA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">Materials Studio 2023</h4>
+                                    <p class="resource-description">Materials Studio 2023材料模拟软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlmIuZ1FbpyYMsumGNWOFA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">MestReNova 15</h4>
+                                    <p class="resource-description">MestReNova 15中文版，核磁数据处理软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlGgW5b2IXKr5l73iNS5IA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">TBtools 1.1</h4>
+                                    <p class="resource-description">TBtools 1.1生物信息学分析工具。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlLpK9oK1AUes_KQ1AfSsA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">SnapGene 6.0.2</h4>
+                                    <p class="resource-description">SnapGene 6.0.2分子生物学软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSltZki9IOhNjwztIeo7RoA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">MEGA 11.0.13</h4>
+                                    <p class="resource-description">MEGA 11.0.13分子进化遗传分析软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlSusvcXI9r7FrvK-SH68A1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">RadiantViewer</h4>
+                                    <p class="resource-description">RadiantViewer医学影像查看软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSmEkT5b2IXKr5l73iOCWKA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">ImageLab</h4>
+                                    <p class="resource-description">ImageLab图像分析软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSmGKTi9IOhNjwztIeoMciA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">ImageJ FIJI</h4>
+                                    <p class="resource-description">ImageJ FIJI图像处理软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSmIghkeSl1ClG4M3GsILzA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">Image-Pro Plus 6.0</h4>
+                                    <p class="resource-description">Image-Pro Plus 6.0图像分析软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 数据分析类 -->
+                    <div class="resource-category">
+                        <div class="category-header">
+                            <svg class="category-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="18" y1="20" x2="18" y2="10"></line>
+                                <line x1="12" y1="20" x2="12" y2="4"></line>
+                                <line x1="6" y1="20" x2="6" y2="14"></line>
+                            </svg>
+                            <h3 class="category-title">数据分析</h3>
+                            <svg class="expand-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </div>
+                        <div class="category-content">
+                            <div class="category-disclaimer">
+                                <p class="category-disclaimer-text">⚠️ 本分类所有资源均来自互联网，仅用于学习交流。如有侵权，请联系我们删除。</p>
+                            </div>
+                            <a href="https://pan.xunlei.com/s/VOuSl-o9keSl1ClG4M3GrPOXA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">Navicat 17</h4>
+                                    <p class="resource-description">Navicat 17数据库管理工具。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlFKhlRa4iohSY_CAMnlnA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">Tableau 2023</h4>
+                                    <p class="resource-description">Tableau 2023数据可视化软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlinjaYw_c4XnuIfibt_1A1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">Minitab 21</h4>
+                                    <p class="resource-description">Minitab 21统计分析软件（64位）。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSld68dziwqM1mQ8MRp1aEA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">PASS 2025</h4>
+                                    <p class="resource-description">PASS 2025样本量计算软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlRWdlRa4iohSY_CAMurOA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">RevMan 5.4</h4>
+                                    <p class="resource-description">RevMan 5.4荟萃分析软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlyfKaYw_c4XnuIfic50XA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">Lingo 18</h4>
+                                    <p class="resource-description">Lingo 18优化建模软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSm898ZV9jl_tx0tKv7oAbA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">JMatPro 7.0</h4>
+                                    <p class="resource-description">JMatPro 7.0材料性能模拟软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 办公工具类 -->
+                    <div class="resource-category">
+                        <div class="category-header">
+                            <svg class="category-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                            </svg>
+                            <h3 class="category-title">办公工具</h3>
+                            <svg class="expand-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </div>
+                        <div class="category-content">
+                            <div class="category-disclaimer">
+                                <p class="category-disclaimer-text">⚠️ 本分类所有资源均来自互联网，仅用于学习交流。如有侵权，请联系我们删除。</p>
+                            </div>
+                            <a href="https://pan.xunlei.com/s/VOuSlAGFGRcGQgCLUolRuo8UA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">XMind 2026</h4>
+                                    <p class="resource-description">XMind 2026思维导图软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlO8jzLx6ijjQD3AZJ1niA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">Sketchpad 5.0.6</h4>
+                                    <p class="resource-description">Sketchpad 5.0.6几何画板软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSm1m6i9IOhNjwztIeoE-QA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">LaTeX 2026</h4>
+                                    <p class="resource-description">LaTeX 2026排版系统。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Windows</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Mac专用软件 -->
+                    <div class="resource-category">
+                        <div class="category-header">
+                            <svg class="category-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                            <h3 class="category-title">Mac专用软件</h3>
+                            <svg class="expand-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </div>
+                        <div class="category-content">
+                            <div class="category-disclaimer">
+                                <p class="category-disclaimer-text">⚠️ 本分类所有资源均来自互联网，仅用于学习交流。如有侵权，请联系我们删除。</p>
+                            </div>
+                            <a href="https://pan.xunlei.com/s/VOuSkwK4iPrs-ZIXFewmp44UA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">PS (Mac版)</h4>
+                                    <p class="resource-description">Adobe Photoshop Mac版本，图像处理软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Mac</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSkyKPaYw_c4XnuIfibR8tA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">PR (Mac版)</h4>
+                                    <p class="resource-description">Adobe Premiere Pro Mac版本，视频编辑软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Mac</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSl75swzkhdqSl83kKaYccA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">AI (Mac版)</h4>
+                                    <p class="resource-description">Adobe Illustrator Mac版本，矢量图形设计软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Mac</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSl8Zljswu7Pgr8ydu2lC5A1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">AE (Mac版)</h4>
+                                    <p class="resource-description">Adobe After Effects Mac版本，视频特效制作软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Mac</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSl4jE-0Odovfn8DakaD-bA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">AU (Mac版)</h4>
+                                    <p class="resource-description">Adobe Audition Mac版本，音频编辑软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Mac</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSl1rTQ-qcay_3CFSmIXBnA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">LRC (Mac版)</h4>
+                                    <p class="resource-description">Adobe Lightroom Classic Mac版本，照片管理软件。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Mac</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                            <a href="https://pan.xunlei.com/s/VOuSlf-UaYw_c4XnuIfibpeQA1?" target="_blank" class="resource-item">
+                                <div class="resource-info">
+                                    <h4 class="resource-title">Navicat (Mac版)</h4>
+                                    <p class="resource-description">Navicat数据库管理工具Mac版本。</p>
+                                </div>
+                                <div class="resource-meta">
+                                    <span class="resource-size">Mac</span>
+                                    <svg class="download-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="7 10 12 15 17 10"></polyline>
+                                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                                    </svg>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-text">
+                <span>本站所有资源仅供学习交流使用，请于下载后24小时内删除</span>
+                <span class="footer-divider">|</span>
+                <a href="disclaimer.html" class="footer-link">免责声明</a>
+                <span class="footer-divider">|</span>
+                <span>侵权投诉 QQ：3121013950</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- 首次访问弹窗 -->
+    <div id="disclaimer-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">免责声明提示</h2>
+            </div>
+            <div class="modal-body">
+                <p class="modal-text">本站为非盈利性个人资源导航站点，所有资源均收集整理自互联网公开渠道，仅供个人学习、研究和交流使用。</p>
+                <ul class="modal-list">
+                    <li>所有资源的版权归原作者或原公司所有</li>
+                    <li>请于下载后24小时内删除所下载的资源</li>
+                    <li>如需长期使用，请购买正版软件</li>
+                    <li>不得将资源用于任何商业用途或非法用途</li>
+                </ul>
+                <p class="modal-warning">⚠️ 用户因下载、安装、使用本站资源而导致的任何损失，本站不承担任何责任。</p>
+            </div>
+            <div class="modal-footer">
+                <button id="accept-btn" class="modal-button accept">我已阅读并同意</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

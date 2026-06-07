@@ -1,0 +1,27 @@
+# 忽略系统文件
+.DS_Store
+Thumbs.db
+
+# 忽略编辑器配置文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 忽略Trae IDE配置文件
+.trae/
+
+# 忽略设计文档和效果图
+*设计方案.png
+*效果.png
+
+# 忽略临时文件
+*.tmp
+*.log
+
+# 忽略node_modules（如果将来添加）
+node_modules/
+
+# 忽略构建输出
+dist/
+build/
