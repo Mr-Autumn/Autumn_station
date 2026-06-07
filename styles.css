@@ -135,6 +135,7 @@ body {
     display: none; /* 默认隐藏（桌面端） */
     margin-bottom: 12px;
     padding: 0;
+    width: 100%; /* 确保占满宽度 */
 }
 
 .mobile-search-container .search-form {
@@ -145,15 +146,23 @@ body {
 .mobile-search-container .search-box-wrapper {
     background-color: #FFFFFF;
     border: 1px solid var(--border-color);
-    border-radius: 8px;
+    border-radius: 12px; /* 和卡片圆角一致 */
     display: flex;
     align-items: center;
     overflow: hidden;
+    width: 100%; /* 确保占满宽度 */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05); /* 添加轻微阴影 */
+    transition: all 0.2s ease; /* 添加过渡效果 */
+}
+
+.mobile-search-container .search-box-wrapper:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 2px 6px rgba(51, 42, 51, 0.1); /* 悬停时阴影加深 */
 }
 
 .mobile-search-container .search-box {
     flex: 1;
-    padding: 10px 14px;
+    padding: 12px 16px; /* 增加padding，和卡片一致 */
     font-size: 14px;
     border: none;
     background-color: transparent;
@@ -166,17 +175,24 @@ body {
 }
 
 .mobile-search-container .search-button {
-    padding: 10px 12px;
+    padding: 12px 14px; /* 增加padding */
     background-color: var(--primary-color);
     border: none;
     cursor: pointer;
     display: flex;
     align-items: center;
     justify-content: center;
+    transition: background-color 0.2s ease;
+}
+
+.mobile-search-container .search-button:hover {
+    background-color: var(--hover-color);
 }
 
 .mobile-search-container .search-button svg {
     color: #FFFFFF;
+    width: 18px; /* 增加图标大小 */
+    height: 18px;
 }
 
 /* ==================== 主体布局 ==================== */
@@ -553,16 +569,26 @@ body {
 
     /* 移动端搜索框样式 */
     .mobile-search-container {
-        margin-bottom: 10px;
+        margin-bottom: 8px;
+        width: 100%;
+    }
+
+    .mobile-search-container .search-box-wrapper {
+        border-radius: 8px; /* 移动端圆角 */
     }
 
     .mobile-search-container .search-box {
-        padding: 8px 12px;
+        padding: 10px 12px; /* 移动端padding */
         font-size: 13px;
     }
 
     .mobile-search-container .search-button {
-        padding: 8px 10px;
+        padding: 10px 12px;
+    }
+
+    .mobile-search-container .search-button svg {
+        width: 16px;
+        height: 16px;
     }
 
     .download-warning {
