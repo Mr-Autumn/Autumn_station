@@ -63,6 +63,22 @@
             <!-- 导航页 -->
             <section id="navigation-page" class="page active">
                 <h2 class="page-title">网站导航</h2>
+                
+                <!-- 移动端搜索框（仅移动端显示） -->
+                <div class="mobile-search-container">
+                    <form action="https://www.bing.com/search" method="get" target="_blank" class="search-form">
+                        <div class="search-box-wrapper">
+                            <input type="text" name="q" placeholder="在Bing搜索..." class="search-box">
+                            <button type="submit" class="search-button">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <path d="m21 21-4.35-4.35"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                
                 <div class="cards-grid">
                     <!-- MSDN 我告诉你 -->
                     <a href="https://msdn.itellyou.cn/" target="_blank" class="card">
