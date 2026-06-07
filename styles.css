@@ -444,61 +444,352 @@ body {
     .search-container {
         flex: 0 1 400px;
     }
+
+    .header {
+        height: 80px;
+    }
+
+    .header-content {
+        padding: 0 20px;
+    }
 }
 
 @media (max-width: 767px) {
+    .header {
+        height: 60px;
+    }
+
     .header-content {
-        padding: 0 16px;
+        padding: 0 12px;
+        flex-direction: column;
+        gap: 8px;
     }
 
     .logo-container {
-        gap: 12px;
+        gap: 8px;
+        flex-shrink: 0;
     }
 
     .logo {
-        height: 48px;
+        height: 40px;
     }
 
     .logo-text {
-        font-size: 18px;
+        font-size: 16px;
     }
 
     .search-container {
-        flex: 1;
-        max-width: 300px;
+        width: 100%;
+        max-width: none;
+        order: 2;
+    }
+
+    .search-box {
+        padding: 8px 12px;
+        font-size: 14px;
     }
 
     .content {
-        padding: 16px;
+        padding: 12px;
     }
 
     .page-title {
-        font-size: 24px;
+        font-size: 20px;
+        margin-bottom: 16px;
     }
 
+    .download-warning {
+        padding: 10px;
+        font-size: 12px;
+        margin-bottom: 12px;
+    }
+
+    /* 导航卡片优化 */
     .cards-grid {
         grid-template-columns: 1fr;
-        gap: 16px;
+        gap: 12px;
     }
 
     .card {
-        padding: 20px;
+        padding: 16px;
+    }
+
+    .card-icon {
+        width: 36px;
+        height: 36px;
+        margin-bottom: 12px;
+    }
+
+    .card-title {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+
+    .card-description {
+        font-size: 13px;
+    }
+
+    /* 资源项优化 */
+    .resource-category {
+        margin-bottom: 12px;
+    }
+
+    .category-header {
+        padding: 12px 16px;
+    }
+
+    .category-icon {
+        width: 18px;
+        height: 18px;
+    }
+
+    .category-title {
+        font-size: 16px;
+    }
+
+    .category-content {
+        padding: 0;
+    }
+
+    .category-disclaimer {
+        margin: 0 12px 12px 12px;
+        padding: 10px 12px;
+    }
+
+    .category-disclaimer-text {
+        font-size: 12px;
     }
 
     .resource-item {
+        padding: 12px 16px;
         flex-direction: column;
         align-items: flex-start;
-        gap: 12px;
+        gap: 8px;
     }
 
     .resource-info {
         margin-right: 0;
-        margin-bottom: 8px;
+        margin-bottom: 0;
+        width: 100%;
+    }
+
+    .resource-title {
+        font-size: 15px;
+        margin-bottom: 6px;
+    }
+
+    .resource-description {
+        font-size: 12px;
+        line-height: 1.4;
     }
 
     .resource-meta {
         width: 100%;
         justify-content: space-between;
+        padding-top: 8px;
+        border-top: 1px solid var(--border-color);
+    }
+
+    .resource-size {
+        font-size: 12px;
+    }
+
+    /* 获取提取码说明优化 */
+    .extract-code-guide {
+        margin-bottom: 12px;
+    }
+
+    .extract-code-guide .guide-content {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 12px;
+        gap: 12px;
+    }
+
+    .extract-code-guide .guide-steps {
+        width: 100%;
+        gap: 6px;
+    }
+
+    .extract-code-guide .guide-step {
+        gap: 6px;
+        flex-wrap: wrap;
+    }
+
+    .step-badge {
+        width: 18px;
+        height: 18px;
+        font-size: 11px;
+    }
+
+    .step-text {
+        font-size: 12px;
+        flex: 1;
+    }
+
+    .extract-code {
+        font-size: 11px;
+        padding: 1px 4px;
+    }
+
+    .copy-button {
+        padding: 3px 8px;
+        font-size: 11px;
+        margin-left: 4px;
+    }
+
+    .guide-images {
+        width: 100%;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .guide-img {
+        width: 60px;
+    }
+
+    /* 页脚优化 */
+    .footer {
+        position: relative;
+        margin-top: 16px;
+        padding: 10px 12px;
+    }
+
+    .footer-text {
+        flex-direction: column;
+        gap: 6px;
+        font-size: 12px;
+    }
+
+    .footer-divider {
+        display: none;
+    }
+
+    /* 弹窗优化 */
+    .modal-content {
+        width: 95%;
+        max-height: 85vh;
+        margin: 10px;
+    }
+
+    .modal-header {
+        padding: 16px;
+    }
+
+    .modal-title {
+        font-size: 18px;
+    }
+
+    .modal-body {
+        padding: 16px;
+    }
+
+    .modal-text {
+        font-size: 14px;
+    }
+
+    .modal-list li {
+        font-size: 13px;
+        padding: 6px 0;
+        padding-left: 20px;
+    }
+
+    .modal-warning {
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .modal-footer {
+        padding: 16px;
+    }
+
+    .modal-button {
+        padding: 10px 24px;
+        font-size: 14px;
+    }
+
+    /* 侧边栏优化 */
+    .sidebar {
+        width: 260px;
+    }
+
+    .sidebar-header {
+        padding: 16px;
+    }
+
+    .sidebar-title {
+        font-size: 18px;
+    }
+
+    .nav-item {
+        padding: 12px 16px;
+        font-size: 15px;
+    }
+
+    .nav-item svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    /* 移动端菜单按钮优化 */
+    .mobile-menu-button {
+        width: 48px;
+        height: 48px;
+        bottom: 16px;
+        right: 16px;
+    }
+
+    .mobile-menu-button svg {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        height: 50px;
+    }
+
+    .logo {
+        height: 36px;
+    }
+
+    .logo-text {
+        font-size: 14px;
+    }
+
+    .search-box {
+        padding: 6px 10px;
+        font-size: 13px;
+    }
+
+    .content {
+        padding: 8px;
+    }
+
+    .page-title {
+        font-size: 18px;
+    }
+
+    .card {
+        padding: 12px;
+    }
+
+    .card-icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .card-title {
+        font-size: 14px;
+    }
+
+    .card-description {
+        font-size: 12px;
+    }
+
+    .guide-img {
+        width: 50px;
     }
 }
 
